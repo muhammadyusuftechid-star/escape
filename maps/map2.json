@@ -1,0 +1,16 @@
+{
+    "id": "lava",
+    "name": "Lava Arena",
+    "description": "Arena panas dengan celah cepat",
+    "icon": "🌋",
+    "color": "#ff6600",
+    "background": "linear-gradient(135deg, #ff4e50, #f9d423)",
+    "gapSize": 0.2,
+    "wallColor": "#ff6600",
+    "shadowColor": "rgba(255, 102, 0, 0.4)",
+    "difficulty": "Expert",
+    "speed": 2.0,
+    "isDual": false,
+    "isChaos": false,
+    "isFrozen": false
+}

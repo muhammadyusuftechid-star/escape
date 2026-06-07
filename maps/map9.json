@@ -1,0 +1,16 @@
+{
+    "id": "space",
+    "name": "Space Arena",
+    "description": "Arena luar angkasa dengan celah lambat",
+    "icon": "🌌",
+    "color": "#1e90ff",
+    "background": "radial-gradient(circle, #0a0a23, #020205)",
+    "gapSize": 0.3,
+    "wallColor": "#1e90ff",
+    "shadowColor": "rgba(30, 144, 255, 0.4)",
+    "difficulty": "Normal",
+    "speed": 0.9,
+    "isDual": false,
+    "isChaos": false,
+    "isFrozen": false
+}

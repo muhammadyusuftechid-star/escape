@@ -1,0 +1,16 @@
+{
+    "id": "neon",
+    "name": "Neon Arena",
+    "description": "Arena dengan cahaya neon",
+    "icon": "✨",
+    "color": "#39ff14",
+    "background": "radial-gradient(circle, #0f0f0f, #000000)",
+    "gapSize": 0.3,
+    "wallColor": "#39ff14",
+    "shadowColor": "rgba(57, 255, 20, 0.4)",
+    "difficulty": "Sulit",
+    "speed": 1.8,
+    "isDual": false,
+    "isChaos": false,
+    "isFrozen": false
+}

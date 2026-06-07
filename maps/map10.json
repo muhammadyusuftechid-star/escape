@@ -1,0 +1,16 @@
+{
+    "id": "cyberpunk",
+    "name": "Cyberpunk Arena",
+    "description": "Arena cyberpunk penuh teknologi",
+    "icon": "🤖",
+    "color": "#ffff00",
+    "background": "linear-gradient(135deg, #001f3f, #000000)",
+    "gapSize": 0.22,
+    "wallColor": "#ffff00",
+    "shadowColor": "rgba(255, 255, 0, 0.4)",
+    "difficulty": "Sulit",
+    "speed": 1.7,
+    "isDual": false,
+    "isChaos": false,
+    "isFrozen": false
+}

@@ -1,0 +1,16 @@
+{
+    "id": "chaos",
+    "name": "Chaos Arena",
+    "description": "Celah bergerak acak",
+    "icon": "🌀",
+    "color": "#d53f8c",
+    "background": "radial-gradient(circle, #553c9a, #2d3748)",
+    "gapSize": 0.35,
+    "wallColor": "#d53f8c",
+    "shadowColor": "rgba(213, 63, 140, 0.4)",
+    "difficulty": "Expert",
+    "speed": 1.0,
+    "isDual": false,
+    "isChaos": true,
+    "isFrozen": false
+}
