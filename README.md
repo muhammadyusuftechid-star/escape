@@ -225,12 +225,6 @@ Tambahkan file konfigurasi arena baru berformat `.json` di dalam folder `/maps/`
 *   `friction`: Mengatur gaya hambat gesekan di dalam arena.
 *   `restitution`: Nilai kelentingan pantulan bola (kelentingan sempurna = 1).
 *   `gravity`: Gaya tarik gravitasi bola ke bawah.
-
----
-
-## 📜 Lisensi & Hak Cipta
-Aplikasi ini dikembangkan untuk tujuan komunitatif, hiburan kasual, dan pembelajaran interaktif. Silakan modifikasi, tingkatkan, dan kembangkan lebih jauh sesuai kebutuhan Anda atau komunitas Anda!
-
 ---
 > [!IMPORTANT]
 > **Pesan Tim Pengembang:** Pastikan untuk menjaga integritas file `utils.js` karena file tersebut memuat inti logika pertukaran data database dan sistem anti-cheat. Perubahan struktur data secara ceroboh dapat merusak sinkronisasi papan peringkat global.
