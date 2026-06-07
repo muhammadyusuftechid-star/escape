@@ -7,4 +7,5 @@ env-config.js
 node_modules/
 
 # Logs
-*.log
+*.log*.md
+!README.md
