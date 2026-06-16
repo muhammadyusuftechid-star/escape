@@ -8,8 +8,6 @@
 
 **Escape Challenge** adalah platform simulasi permainan berbasis web interaktif dan kolaboratif. Dengan visualisasi simulasi fisika bola di dalam lingkaran berputar dengan celah/dinding dinamis, sistem ini menawarkan pengalaman gamifikasi yang kompetitif, menghibur, dan adiktif. 
 
-Aplikasi ini dirancang khusus untuk memenuhi kebutuhan **Live Streamers (TikTok/YouTube)** sebagai media interaksi instan (*ice-breaker*) dengan penonton, serta kegiatan pemecahan suasana (*ice breaking*) dalam lingkup korporat, edukasi, maupun acara komunitas.
-
 ---
 
 ## 🌟 Fitur Utama (Core Features)
